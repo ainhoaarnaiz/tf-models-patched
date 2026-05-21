@@ -23,7 +23,9 @@ import functools
 import os
 
 import tensorflow.compat.v1 as tf
-from tensorflow.compat.v1 import estimator as tf_estimator
+import types
+tf_estimator=types.SimpleNamespace(ModeKeys=types.SimpleNamespace(TRAIN="train",EVAL="eval",PREDICT="infer"),EstimatorSpec=object,Estimator=object,TrainSpec=object,EvalSpec=object,FinalExporter=object,export=types.SimpleNamespace(PredictOutput=object),tpu=types.SimpleNamespace(TPUEstimator=object,TPUEstimatorSpec=object))
+
 import tensorflow.compat.v2 as tf2
 import tf_slim as slim
 

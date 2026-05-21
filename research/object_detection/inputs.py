@@ -21,7 +21,9 @@ from __future__ import print_function
 import functools
 
 import tensorflow.compat.v1 as tf
-from tensorflow.compat.v1 import estimator as tf_estimator
+import types
+tf_estimator=types.SimpleNamespace(export=types.SimpleNamespace(ServingInputReceiver=lambda features,receiver_tensors:({"features":features,"receiver_tensors":receiver_tensors})))
+
 from object_detection.builders import dataset_builder
 from object_detection.builders import image_resizer_builder
 from object_detection.builders import model_builder
